@@ -36,7 +36,7 @@ Every query is **explicitly routed** to one of 5 handlers:
 | `LIVE_LOOKUP` | Tavily web search → LLM summary | ✅ Summarization only |
 | `INGEST` | LLM structured extraction | ✅ Always |
 
-**Every routing decision is logged**: `[ROUTER] query="..." -> intent=COUNT (matched fast-path, no LLM call)`
+**Every routing decision is logged**: `[ROUTER] query="...." -> intent=COUNT (matched fast-path, no LLM call)`
 
 ## Project Structure
 
@@ -65,4 +65,5 @@ recruit-gpt/
 - Active API Key for **Gemini** or **Groq** (set in `.env`), OR run offline with `LLM_PROVIDER=mock` (no API key required)
 - Tavily API key (optional, for LIVE_LOOKUP web search)
 - All other dependencies are free and local: `sentence-transformers`, `chromadb`
+
 
