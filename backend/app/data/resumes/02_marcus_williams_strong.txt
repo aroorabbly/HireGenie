@@ -1,0 +1,30 @@
+Marcus Williams
+Email: marcus.williams@dev.io | GitHub: github.com/mwilliams
+
+SUMMARY
+Backend Engineer with 4 years building production Python services. Expert in FastAPI and PostgreSQL. AWS certified. Track record of delivering robust APIs in high-traffic environments.
+
+EXPERIENCE
+
+Backend Engineer | PayFlow Technologies | 2022–Present (2 years)
+- Built payment processing APIs with FastAPI handling $50M+ monthly transactions
+- Designed PostgreSQL database with complex multi-table joins and stored procedures
+- Deployed all services to AWS using ECS, RDS (Aurora PostgreSQL), and API Gateway
+- Implemented JWT authentication, OAuth2 flows, and rate limiting middleware
+- Reduced API latency by 40% through query optimization and Redis caching
+
+Backend Developer | Nexus Software | 2020–2022 (2 years)
+- Developed RESTful APIs in Python/Django for e-commerce platform
+- Migrated on-premise MySQL to AWS RDS, improving availability to 99.95%
+- Built automated testing pipelines with pytest and GitHub Actions
+
+SKILLS
+Python, FastAPI, Django, PostgreSQL, MySQL, AWS (EC2, ECS, RDS, S3, API Gateway, Lambda), Redis, Docker, GitHub Actions, REST APIs, JWT, OAuth2, SQLAlchemy, pytest, Git, Terraform
+
+EDUCATION
+B.Sc. Computer Engineering | Georgia Tech | 2020
+
+PROJECTS
+- Built open-source rate-limiting middleware for FastAPI (800 stars)
+- Developed internal SQL query analyzer tool used across 3 teams
+- AWS Solutions Architect Associate certified (2022)

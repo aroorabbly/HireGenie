@@ -1,0 +1,30 @@
+Sofia Rodriguez
+Email: sofia.rodriguez@codemail.com | GitHub: github.com/sofiarod
+
+SUMMARY
+Software Engineer with 5 years of Python backend experience. Strong focus on API development, PostgreSQL database design, and cloud deployments. Experienced team lead with a track record of delivering at scale.
+
+EXPERIENCE
+
+Senior Software Engineer | Meridian Analytics | 2020–Present (4 years)
+- Led a team of 4 engineers building Python FastAPI analytics platform serving Fortune 500 clients
+- Designed multi-tenant PostgreSQL database architecture supporting 200+ client accounts
+- Deployed and managed AWS infrastructure: EKS (Kubernetes), RDS, S3, CloudFront
+- Established code review processes and coding standards that reduced bugs by 45%
+- Built internal API gateway with rate limiting, authentication, and detailed audit logging
+
+Backend Engineer | QuickShip Logistics | 2019–2020 (1 year)
+- Built route optimization APIs in Python Flask with PostgreSQL backend
+- Integrated AWS S3 for document storage and Lambda for async processing tasks
+- Improved SQL query performance by 60% through proper indexing and query rewrites
+
+SKILLS
+Python, FastAPI, Flask, PostgreSQL, MySQL, AWS (EKS, EC2, RDS, S3, Lambda, CloudFront, SQS), Kubernetes, Docker, REST APIs, GraphQL, SQLAlchemy, Redis, pytest, GitHub Actions, Terraform, Git
+
+EDUCATION
+B.Eng. Computer Engineering | University of Toronto | 2019
+
+PROJECTS
+- Built ML model serving API using FastAPI + PostgreSQL + AWS SageMaker
+- Contributed Kubernetes operator for managing Python workers (open source, 300 stars)
+- Automated database backup and recovery system for multi-region PostgreSQL setup

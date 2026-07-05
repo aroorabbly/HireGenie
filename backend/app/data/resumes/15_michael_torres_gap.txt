@@ -1,0 +1,35 @@
+Michael Torres
+Email: michael.torres@freelance.io | GitHub: github.com/mtorres
+
+SUMMARY
+Backend Engineer with 6 years of total experience — but with a notable 2-year employment gap (2021–2023) due to a family caregiving situation and freelance contract work. Strong Python and PostgreSQL skills. AWS experience from earlier roles. Actively returning to full-time employment.
+
+EXPERIENCE
+
+Freelance Software Consultant | Self-employed | 2021–2023 (2 years — gap period)
+- Completed 3 small contract projects for local businesses (part-time, not full-time employment)
+- Built a Python Flask API for a small retail client (PostgreSQL backend)
+- Automation scripts in Python for a legal firm's document processing
+- Note: reduced work capacity during this period due to family caregiving responsibilities
+
+Backend Engineer | Apex Technologies | 2018–2021 (3 years)
+- Built Python/Django REST APIs for B2B SaaS platform
+- Worked extensively with PostgreSQL: schema design, migrations, query optimization
+- Deployed services on AWS (EC2, RDS, S3, CloudWatch)
+- Led integration of third-party payment and communication APIs
+- Established unit testing practices with pytest, achieving 80% coverage
+
+Junior Developer | CodeBase Ltd | 2017–2018 (1 year)
+- Python Flask APIs and MySQL database administration
+- Basic AWS setup (EC2, S3)
+
+SKILLS
+Python, Django, Flask, FastAPI (self-taught, 2023–present), PostgreSQL, MySQL, AWS (EC2, RDS, S3, CloudWatch), REST APIs, SQLAlchemy, pytest, Docker, Git, Redis (basic)
+
+EDUCATION
+B.Sc. Computer Science | University of Texas at Austin | 2017
+
+PROJECTS
+- Rebuilt personal finance tracker app from Flask to FastAPI (2023 — learning project)
+- Contributed to open-source Python async library during gap period
+- Mentored two junior developers pro-bono during gap period via online platform

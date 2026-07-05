@@ -1,0 +1,30 @@
+Rajesh Patel
+Email: rajesh.patel@mleng.com | GitHub: github.com/rajeshpatel
+
+SUMMARY
+Machine Learning Engineer with 4 years of experience in Python and data engineering. Strong Python skills and some AWS exposure. Less focus on API development or SQL — primary experience is in ML pipelines and data processing.
+
+EXPERIENCE
+
+Machine Learning Engineer | InsightAI | 2021–Present (3 years)
+- Built ML model training and inference pipelines using Python, Pandas, and scikit-learn
+- Deployed ML models as REST APIs using FastAPI (limited production scope)
+- Used AWS S3 and SageMaker for model storage and training jobs
+- Wrote Python scripts for data preprocessing and feature engineering
+- Minimal PostgreSQL experience — primarily used SQLite and CSV files for data storage
+
+Data Scientist | AnalyticsCo | 2020–2021 (1 year)
+- Performed exploratory data analysis and built predictive models in Python
+- Created data visualizations with matplotlib and plotly
+- Worked with Pandas DataFrames; minimal SQL database experience
+
+SKILLS
+Python, FastAPI (limited), pandas, scikit-learn, numpy, AWS (S3, SageMaker), SQLite, SQL (basic), REST APIs (basic), Docker (basic), Git, Jupyter, matplotlib
+
+EDUCATION
+M.Sc. Data Science | IIT Bombay | 2020
+
+PROJECTS
+- Real-time fraud detection model served via FastAPI endpoint
+- Kaggle competition: top 5% in tabular data prediction challenge
+- Open source: Python library for ML experiment tracking

@@ -1,0 +1,6 @@
+.env
+*.env
+backend/.env
+.env
+*.env
+node_modules/

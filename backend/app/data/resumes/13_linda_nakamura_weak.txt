@@ -1,0 +1,31 @@
+Linda Nakamura
+Email: linda.nakamura@pmmail.com
+
+SUMMARY
+Product Manager with 6 years of experience in B2B SaaS products. Strong stakeholder management and roadmap planning skills. No engineering or coding experience — transitioned from business analyst role.
+
+EXPERIENCE
+
+Senior Product Manager | ProductCo | 2021–Present (3 years)
+- Defined product roadmap and worked with engineering teams on technical requirements
+- Wrote user stories and acceptance criteria for REST API features (no coding)
+- Coordinated AWS infrastructure projects (stakeholder, not implementer)
+- Ran A/B tests and analyzed product metrics using SQL (basic SELECT queries only)
+- Managed relationships with 20+ enterprise customers
+
+Product Manager | StartupXYZ | 2018–2021 (3 years)
+- Launched 4 major product features from ideation to release
+- Collaborated with backend and frontend engineers daily
+- Basic SQL for data analysis using Tableau
+
+SKILLS
+Product management, Agile, Scrum, Jira, Confluence, SQL (basic), Tableau, Figma, Excel, PowerPoint, Customer interviews, Roadmap planning, A/B testing
+
+EDUCATION
+MBA, Product Management | Kellogg School of Management | 2018
+B.A. Business Administration | University of Oregon | 2015
+
+PROJECTS
+- Led 0-to-1 product launch generating $2M ARR in first year
+- Implemented OKR framework across product organization
+- Published article on product-led growth strategies (1k LinkedIn shares)

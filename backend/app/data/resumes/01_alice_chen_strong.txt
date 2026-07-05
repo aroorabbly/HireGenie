@@ -1,0 +1,30 @@
+Alice Chen
+Email: alice.chen@email.com | LinkedIn: linkedin.com/in/alicechen | GitHub: github.com/alicechen
+
+SUMMARY
+Senior Backend Engineer with 5 years of experience building scalable APIs and distributed systems. Deep expertise in Python, FastAPI, and AWS. Passionate about clean architecture and high-performance systems.
+
+EXPERIENCE
+
+Senior Backend Engineer | DataStream Inc. | 2021–Present (3 years)
+- Designed and led development of a FastAPI-based microservices platform serving 2M+ requests/day
+- Architected PostgreSQL schemas supporting 500GB+ of transactional data with 99.9% uptime
+- Migrated legacy monolith to AWS (EC2, RDS, S3, Lambda), reducing infrastructure costs by 35%
+- Built CI/CD pipelines with GitHub Actions; wrote 90%+ test coverage across all services
+- Mentored 3 junior engineers; conducted 50+ code reviews per quarter
+
+Backend Engineer | StartBridge | 2019–2021 (2 years)
+- Built RESTful APIs in Python/Flask serving B2B SaaS product
+- Optimized SQL queries, reducing average query time from 800ms to 120ms
+- Deployed services on AWS EC2 and RDS in multi-AZ configuration
+
+SKILLS
+Python, FastAPI, Flask, PostgreSQL, MySQL, AWS (EC2, S3, RDS, Lambda, CloudWatch), Docker, Kubernetes, Redis, GitHub Actions, SQL, REST APIs, SQLAlchemy, Alembic, pytest, Git
+
+EDUCATION
+B.Sc. Computer Science | University of Waterloo | 2019
+
+PROJECTS
+- Open-source FastAPI auth library (1.2k GitHub stars)
+- Contributed to SQLAlchemy core with performance patch (merged 2022)
+- Built real-time analytics dashboard with WebSockets + Redis pub/sub

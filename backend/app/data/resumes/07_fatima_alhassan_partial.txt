@@ -1,0 +1,30 @@
+Fatima Al-Hassan
+Email: fatima.alhassan@techpro.com
+
+SUMMARY
+Software Engineer with 3 years of experience, primarily in Node.js and JavaScript backends. Currently transitioning to Python. Strong database skills with PostgreSQL and some AWS exposure. Enthusiastic learner with solid fundamentals.
+
+EXPERIENCE
+
+Backend Engineer | DigitalEdge | 2021–Present (3 years)
+- Built RESTful APIs using Node.js (Express) serving 100k+ daily users
+- Designed and maintained PostgreSQL databases with complex schema migrations
+- Used AWS (EC2, RDS PostgreSQL, S3) for deployment and storage
+- Collaborated with frontend team to define API contracts
+- Wrote integration tests using Jest; maintained 75% test coverage
+
+Web Developer | CreativeMash | 2021 (6 months)
+- Developed backend features in Node.js/Express
+- Worked with MySQL and some PostgreSQL
+- Basic Docker setup for local development
+
+SKILLS
+Node.js, JavaScript, Express.js, Python (learning — 6 months), PostgreSQL, MySQL, AWS (EC2, RDS, S3), Docker, REST APIs, SQL, Git, Jest
+
+EDUCATION
+B.Sc. Computer Science | American University of Sharjah | 2021
+
+PROJECTS
+- E-commerce platform API with Node.js + PostgreSQL + AWS deployment
+- Personal project: rewrote Node.js microservice in Python FastAPI (learning project)
+- Automated SQL schema documentation generator

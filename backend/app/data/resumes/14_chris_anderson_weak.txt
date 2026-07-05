@@ -1,0 +1,29 @@
+Chris Anderson
+Email: chris.anderson@rubyrails.dev
+
+SUMMARY
+Ruby on Rails developer with 4 years building web applications. No Python or FastAPI experience. Strong in backend development, SQL, and some AWS — but entirely in the Ruby ecosystem.
+
+EXPERIENCE
+
+Backend Engineer | RailsForge | 2020–Present (4 years)
+- Built full-stack web apps using Ruby on Rails and PostgreSQL
+- Deployed applications on AWS (EC2, RDS, S3) using Capistrano
+- Designed RESTful APIs in Rails consumed by mobile and SaaS clients
+- Worked with Sidekiq (Redis-backed job queues) and ActionCable for real-time features
+- Maintained 80%+ RSpec test coverage across all Rails applications
+
+Junior Developer | WebRails Agency | 2020 (6 months)
+- Ruby on Rails CRUD applications with PostgreSQL
+- HTML/CSS/JavaScript frontend work
+
+SKILLS
+Ruby, Ruby on Rails, PostgreSQL, MySQL, AWS (EC2, RDS, S3), Redis, Sidekiq, REST APIs, RSpec, Docker, Git, Heroku, JavaScript (basic)
+
+EDUCATION
+B.Sc. Computer Science | University of Colorado | 2020
+
+PROJECTS
+- E-commerce platform in Ruby on Rails with 50k+ monthly users
+- Custom payment integration with Stripe API and Rails
+- Open source Rails authentication gem (400 stars)

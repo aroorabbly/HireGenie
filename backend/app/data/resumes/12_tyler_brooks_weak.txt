@@ -1,0 +1,29 @@
+Tyler Brooks
+Email: tyler.brooks@frontdev.com
+
+SUMMARY
+Frontend Engineer with 5 years of experience in React, TypeScript, and modern JavaScript frameworks. No backend or server-side development experience. Strong UI/UX sensibility and design systems knowledge.
+
+EXPERIENCE
+
+Senior Frontend Engineer | PixelPerfect Inc. | 2020–Present (4 years)
+- Built complex React applications with TypeScript and Redux state management
+- Developed reusable component libraries and design systems
+- Integrated with backend REST APIs (consumed APIs, did not build them)
+- Optimized web application performance — Core Web Vitals improvement by 40%
+- Led accessibility (WCAG 2.1) initiative across product suite
+
+Frontend Developer | WebCraft Studio | 2019–2020 (1 year)
+- Built responsive UIs with React and vanilla JavaScript
+- Worked with CSS-in-JS libraries and styled-components
+
+SKILLS
+React, TypeScript, JavaScript, Redux, HTML5, CSS3, SASS, Webpack, Vite, Jest, Cypress, Figma, REST API consumption, Git
+
+EDUCATION
+B.A. Graphic Design with Computing Minor | UCLA | 2019
+
+PROJECTS
+- Open source React component library (2k GitHub stars)
+- Design system implementation for SaaS product (50k+ users)
+- Mentored 5 junior frontend developers

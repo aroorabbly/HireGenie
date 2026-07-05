@@ -1,0 +1,40 @@
+Backend Engineer — Job Description
+Company: TechCorp Solutions
+Location: Remote (US/Canada preferred)
+
+About the Role
+We are looking for an experienced Backend Engineer to join our Platform Engineering team. You will design, build, and maintain scalable RESTful APIs and backend services that power our core product. You'll work closely with frontend teams, DevOps, and product managers in a fast-paced, collaborative environment.
+
+Requirements
+- 3–5 years of professional software engineering experience
+- Strong proficiency in Python (FastAPI, Django, or Flask)
+- Hands-on experience with relational databases: PostgreSQL or MySQL
+- Experience deploying and managing services on AWS (EC2, S3, RDS, Lambda)
+- Strong understanding of RESTful API design principles
+- Experience with SQL query optimization and database schema design
+
+Nice to Have
+- Experience with Docker and Kubernetes
+- Familiarity with message queues (Redis, RabbitMQ, Kafka)
+- CI/CD pipeline experience (GitHub Actions, Jenkins, CircleCI)
+- Knowledge of GraphQL or gRPC
+- Contributions to open-source projects
+
+Responsibilities
+- Design and implement high-performance RESTful APIs using Python/FastAPI
+- Write efficient SQL queries and manage PostgreSQL database schemas
+- Deploy and monitor services on AWS infrastructure
+- Participate in code reviews and maintain high engineering standards
+- Collaborate with frontend engineers to define API contracts
+- Troubleshoot production incidents and optimize system performance
+- Write unit and integration tests to ensure code quality
+- Document APIs and internal systems
+
+What We Offer
+- Competitive salary: $130,000–$165,000 USD annually
+- Remote-first culture with flexible working hours
+- Health, dental, and vision benefits
+- $2,000 annual learning and development budget
+- 20 days PTO + company holidays
+
+We are an equal opportunity employer and encourage applications from all backgrounds.

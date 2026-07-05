@@ -1,0 +1,30 @@
+Sarah Thompson
+Email: sarah.thompson@backend.dev
+
+SUMMARY
+Backend Engineer with 7 years of experience — primarily in Java and Spring Boot with recent Python experience. Strong database skills and enterprise-scale API design. Over-qualified in years but missing direct Python/FastAPI production experience.
+
+EXPERIENCE
+
+Senior Backend Engineer | Enterprise Systems Corp | 2018–Present (6 years)
+- Led design of high-throughput transaction processing system in Java/Spring Boot
+- Designed PostgreSQL and Oracle database schemas handling millions of records daily
+- Deployed enterprise applications on AWS (EC2, RDS, ECS) with multi-region failover
+- Managed team of 6 engineers; set architectural standards and reviewed all PRs
+- Implemented RESTful APIs serving 50M+ requests daily
+
+Backend Developer | GlobalTech Solutions | 2017–2018 (1 year)
+- Developed microservices using Java Spring Boot and MySQL
+- Some Python scripting for data migration tasks
+- AWS EC2 and S3 deployments
+
+SKILLS
+Java, Spring Boot, Python (scripting/basic), PostgreSQL, MySQL, Oracle DB, AWS (EC2, RDS, ECS, S3), REST APIs, Microservices, Docker, Kubernetes, Git, Maven, Jenkins
+
+EDUCATION
+B.Sc. Computer Science | University of Michigan | 2017
+
+PROJECTS
+- Designed distributed transaction system processing $1B+ annually
+- Led cloud migration of 15 legacy Java services to AWS
+- Internal Python tooling for database migration automation

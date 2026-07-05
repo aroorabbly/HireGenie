@@ -1,0 +1,30 @@
+Priya Sharma
+Email: priya.sharma@techmail.com | Portfolio: priyasharma.dev
+
+SUMMARY
+Full-stack engineer with 4 years specializing in backend Python services and cloud infrastructure. Strong PostgreSQL and AWS skills. Delivered multiple high-availability APIs from design to production.
+
+EXPERIENCE
+
+Software Engineer II | CloudMesh Corp | 2021–Present (3 years)
+- Architected RESTful backend APIs using Python FastAPI, deployed on AWS Lambda + API Gateway
+- Managed PostgreSQL RDS instances: schema migrations, indexing strategies, query tuning
+- Built data pipelines integrating S3, RDS, and SQS for event-driven architecture
+- Maintained 99.99% API uptime through load balancing and auto-scaling configurations
+- Implemented comprehensive monitoring using CloudWatch and Datadog dashboards
+
+Junior Engineer | WebForge Labs | 2020–2021 (1 year)
+- Built Python REST APIs using Flask; handled SQL schema design for MySQL databases
+- Assisted in Docker containerization of legacy Python applications
+- Wrote integration tests reducing production bug rate by 30%
+
+SKILLS
+Python, FastAPI, Flask, PostgreSQL, MySQL, AWS (Lambda, API Gateway, S3, RDS, SQS, CloudWatch), Docker, REST APIs, SQLAlchemy, pytest, Redis, GitHub Actions, Datadog, Git
+
+EDUCATION
+M.Sc. Software Engineering | Carnegie Mellon University | 2020
+
+PROJECTS
+- Serverless API framework template for FastAPI + AWS Lambda (GitHub: 600 stars)
+- Led database migration of 10TB PostgreSQL dataset with zero downtime
+- Published technical blog on AWS Lambda cold start optimization (5k readers)

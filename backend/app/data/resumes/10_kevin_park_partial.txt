@@ -1,0 +1,30 @@
+Kevin Park
+Email: kevin.park@devmail.com
+
+SUMMARY
+DevOps Engineer with 4 years of deep AWS and infrastructure experience. Python scripting skills. No direct backend API development experience — focus is on infrastructure, deployment pipelines, and reliability engineering.
+
+EXPERIENCE
+
+DevOps Engineer | CloudScale Corp | 2021–Present (3 years)
+- Managed AWS infrastructure: EC2, RDS, S3, Lambda, EKS, CloudWatch, IAM
+- Wrote Python automation scripts for infrastructure management (boto3)
+- Set up CI/CD pipelines with GitHub Actions and Terraform
+- Managed PostgreSQL RDS instances: backups, replication, performance tuning
+- Built monitoring and alerting systems using CloudWatch and PagerDuty
+
+Junior DevOps | TechOps Ltd | 2020–2021 (1 year)
+- Assisted with AWS infrastructure setup and Docker containerization
+- Python scripting for server automation tasks
+- Monitored system health and responded to incidents
+
+SKILLS
+AWS (EC2, S3, RDS, Lambda, EKS, CloudFormation, IAM, CloudWatch), Python (scripting/boto3), PostgreSQL (DBA tasks), Docker, Kubernetes, Terraform, GitHub Actions, Bash, Git, Ansible
+
+EDUCATION
+B.Sc. Information Systems | Penn State | 2020
+
+PROJECTS
+- Automated multi-account AWS cost optimization tool in Python (saved $200k/year)
+- Built self-healing EKS cluster with auto-remediation scripts
+- PostgreSQL HA setup with automatic failover using AWS RDS Multi-AZ

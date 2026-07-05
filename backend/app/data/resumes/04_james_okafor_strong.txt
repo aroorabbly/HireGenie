@@ -1,0 +1,30 @@
+James Okafor
+Email: james.okafor@engineermail.com | GitHub: github.com/jokafor
+
+SUMMARY
+Backend Software Engineer with 3.5 years of experience in Python-based backend development and cloud deployments. Solid foundation in PostgreSQL, FastAPI, and AWS services. Strong advocate for clean code and TDD practices.
+
+EXPERIENCE
+
+Backend Engineer | InvoiceAI | 2022–Present (2 years)
+- Built invoice processing backend using Python FastAPI with async request handling
+- Designed normalized PostgreSQL schemas and wrote optimized SQL for financial data queries
+- Deployed microservices on AWS EC2 with RDS PostgreSQL and S3 for file storage
+- Set up GitHub Actions CI/CD pipeline with automated testing and deployment
+- Wrote comprehensive unit and integration test suites (pytest), maintaining 85% coverage
+
+Software Developer | LogicBridge | 2021–2022 (1.5 years)
+- Developed backend features for SaaS product using Python Django REST Framework
+- Worked with PostgreSQL databases including complex reporting queries
+- Contributed to AWS infrastructure setup (VPC, security groups, EC2 deployments)
+
+SKILLS
+Python, FastAPI, Django REST Framework, PostgreSQL, AWS (EC2, RDS, S3, IAM), GitHub Actions, Docker, SQL, REST APIs, SQLAlchemy, pytest, Git, Redis, Celery
+
+EDUCATION
+B.Sc. Software Engineering | University of Lagos | 2021
+
+PROJECTS
+- Built automated financial report generator using FastAPI + Celery + PostgreSQL
+- Created internal DevOps dashboard for monitoring EC2 and RDS metrics
+- Open source contribution: Added async support to popular Python ORM library

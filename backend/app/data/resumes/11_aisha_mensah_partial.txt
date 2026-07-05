@@ -1,0 +1,30 @@
+Aisha Mensah
+Email: aisha.mensah@coder.io
+
+SUMMARY
+Fullstack Developer with 3 years of experience split between frontend (React) and Python backend work. Backend experience is primarily with Django and MongoDB — limited SQL and no AWS production experience.
+
+EXPERIENCE
+
+Fullstack Developer | TrendWeb Agency | 2021–Present (3 years)
+- Built React frontend applications and Python Django REST APIs for 8 client projects
+- Used MongoDB as primary database; some exposure to PostgreSQL on one project
+- Hosted applications on Heroku and DigitalOcean (not AWS)
+- Implemented authentication flows and basic CRUD APIs
+- Collaborated directly with clients on requirements and delivery
+
+Junior Developer | WebStudio | 2021 (8 months)
+- Assisted with Python Django development tasks
+- Basic HTML/CSS/JavaScript frontend work
+- MySQL database queries for reporting
+
+SKILLS
+Python, Django, React, JavaScript, MongoDB, MySQL, PostgreSQL (basic — 1 project), Heroku, DigitalOcean, REST APIs, Git, HTML, CSS, Docker (basic)
+
+EDUCATION
+B.Sc. Computer Science | University of Ghana | 2021
+
+PROJECTS
+- Client portfolio management SaaS app: React + Django + MongoDB
+- Local NGO website with donation processing integration
+- Built automated report generation tool with Python + Excel

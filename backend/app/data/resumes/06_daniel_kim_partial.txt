@@ -1,0 +1,30 @@
+Daniel Kim
+Email: daniel.kim@devmail.io
+
+SUMMARY
+Backend developer with 2 years of Python experience. Comfortable with REST APIs and relational databases. Currently upskilling in cloud technologies. Looking to join a team where I can grow into a senior role.
+
+EXPERIENCE
+
+Junior Backend Developer | AppFusion | 2022–Present (2 years)
+- Built REST APIs using Python Flask for internal tooling applications
+- Worked with MySQL and some PostgreSQL for data storage
+- Basic AWS experience: deployed a few EC2 instances and used S3 for file uploads
+- Wrote unit tests with pytest for existing services
+- Fixed bugs in Django-based legacy application
+
+Intern | CodeHive | 2022 (6 months)
+- Assisted senior engineers with Python scripting tasks
+- Wrote SQL queries for data reporting
+- Set up local development environments using Docker
+
+SKILLS
+Python, Flask, Django, MySQL, PostgreSQL (basic), AWS (EC2, S3 — limited), REST APIs, SQL, pytest, Docker (basic), Git
+
+EDUCATION
+B.Sc. Information Technology | Arizona State University | 2022
+
+PROJECTS
+- Personal project: URL shortener API using Flask + SQLite
+- Created data scraper script for job postings using Python requests + BeautifulSoup
+- Class project: e-commerce site with Django + MySQL
